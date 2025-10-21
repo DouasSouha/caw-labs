@@ -1,0 +1,5 @@
+By opening the “Developer Tools” 
+ and selecting the“Inspector” tab
+I was able to explore the DOM tree of my web page.
+After examining the HTML structure displayed by the browser
+I verified that it matches the DOM tree drawn in question 7

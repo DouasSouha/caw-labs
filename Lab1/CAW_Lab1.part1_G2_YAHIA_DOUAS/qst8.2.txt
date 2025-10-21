@@ -1,0 +1,5 @@
+when i modified the text of one heading <h1>in the Elements tab
+and i also deleted one of the <p> elements 
+After refreshing the page i observed that the modifications were reverted 
+because the DOM Inspector only changes the elements temporarily in the browser
+and doesn't modify our HTML file
